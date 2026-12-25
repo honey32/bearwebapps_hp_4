@@ -26,11 +26,10 @@ export const ColorModeSwitch: FC = () => {
   return (
     <Root>
       <ToggleGroupRoot
-        type="single"
-        value={colorMode}
-        onValueChange={(
-          value: string, // ToggleGroup.Root に型がつかないので応急処置
-        ) => setColorMode((value || "neutral") as typeof colorMode)}
+        value={[colorMode]}
+        onValueChange={(groupValue) =>
+          setColorMode((groupValue[0] || "neutral") as typeof colorMode)
+        }
       >
         <ToggleGroupItem
           value="dark" //
