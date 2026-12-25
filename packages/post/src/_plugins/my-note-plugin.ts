@@ -16,7 +16,7 @@ export const myNotePlugin = (() => {
 
         data.hName = "div";
         data.hProperties = {
-          className: "callout_note",
+          className: ["callout_note"],
         };
       }
     });
