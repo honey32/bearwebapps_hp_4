@@ -49,7 +49,6 @@ export const PostContent = styled("div")`
   }
   :where(p, ul, ol) {
     line-height: 1.8;
-    font-feature-settings: "pwid";
   }
   :where(hr) {
     margin: 2rem 64px;
