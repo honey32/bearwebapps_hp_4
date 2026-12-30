@@ -7,6 +7,7 @@ export const PostContent = styled("div")`
   :where(p) {
     word-break: auto-phrase;
     text-wrap: pretty;
+    overflow-wrap: anywhere;
   }
   :where(h1, h2, h3, h4, h5, h6) {
     word-break: auto-phrase;
@@ -84,6 +85,7 @@ export const PostContent = styled("div")`
     color: var(--color-accent2-fore);
     border-inline-start: 8px solid var(--color-accent2);
     background-color: var(--color-accent2-weak);
+    overflow-wrap: anywhere;
     @media screen and (min-width: 960px) {
       margin-inline: calc(var(--margin-h) - 8px);
     }
