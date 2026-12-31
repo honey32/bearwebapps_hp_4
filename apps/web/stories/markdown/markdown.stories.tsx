@@ -74,10 +74,7 @@ export const Quote = meta.story({
  * Quote と同じ Markdown を狭い画面幅で表示する。
  * 引用内の長い URL がはみ出さないかを見る。
  */
-export const QuoteNarrow = meta.story({
-  args: {
-    markdown: (await import("./fixtures/quote.md")).default,
-  },
+export const QuoteNarrow = Quote.extend({
   globals: {
     viewport: { value: "mobile1", isRotated: false },
   },
