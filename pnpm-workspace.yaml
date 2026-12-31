@@ -14,7 +14,7 @@ catalog:
 allowBuilds:
   "@parcel/watcher": true
   core-js-pure: true
-  esbuild: false
+  esbuild: true
   sharp: true
 
 saveExact: true

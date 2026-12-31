@@ -13,7 +13,9 @@
     "check-format": "turbo check-format:root",
     "check-format:root": "prettier . --check",
     "format": "turbo format:root",
-    "format:root": "prettier . --write"
+    "format:root": "prettier . --write",
+    "storybook": "pnpm --filter web storybook",
+    "build-storybook": "pnpm --filter web build-storybook"
   },
   "devDependencies": {
     "prettier": "3.10.3",

@@ -46,6 +46,7 @@ export const config = [
             { pattern: "{next,react,react-dom}/**", group: "builtin" },
             // subpath-import
             { pattern: "#*", group: "internal", position: "after" },
+            { pattern: "#*/**", group: "internal", position: "after" },
             // ルート相対パス
             { pattern: "@/**", group: "internal", position: "after" },
             // css modules は、なるべく最後に置く

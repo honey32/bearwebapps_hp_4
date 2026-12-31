@@ -5,7 +5,9 @@
       "@/*": ["./*"]
     },
     "typeRoots": ["types"],
-    "jsxImportSource": "@repo/style"
+    "jsxImportSource": "@repo/style",
+    "declaration": false,
+    "declarationMap": false
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
   "exclude": ["node_modules"]
