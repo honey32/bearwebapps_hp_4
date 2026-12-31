@@ -18,6 +18,18 @@ Monorepo using `turborepo` and `pnpm` for tear down code into ui / style (css-in
 pnpm run dev
 ```
 
+## Storybook
+
+Markdown のパースと表示を、記事ページ全体を立ち上げずに確認できます。
+
+```sh
+pnpm run storybook
+```
+
+- `apps/web/stories/markdown/fixtures` の Markdown を直すと、表示がすぐ更新されます
+- `packages/post` のパーサーと `PostContent` のスタイル変更は HMR で反映されます
+- ツールバーからライト / ダークとビューポートを切り替えられます
+
 ## Build
 
 ```sh
