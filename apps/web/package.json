@@ -35,7 +35,7 @@
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
-    "@storybook/addon-docs": "11.1.1",
+    "@storybook/addon-docs": "11.1.2",
     "@storybook/nextjs-vite": "11.1.1",
     "@types/node": "catalog:",
     "@types/react": "catalog:",
