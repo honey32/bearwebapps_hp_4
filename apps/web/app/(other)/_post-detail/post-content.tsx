@@ -92,7 +92,7 @@ export const PostContent = styled("div")`
       --margin-h: 16px;
     }
   }
-  :where(:global(.callout_note)) {
+  :where(.callout_note) {
     margin-block: 1.5rem;
     margin-inline: var(--margin-h);
     font-size: 0.9rem;
