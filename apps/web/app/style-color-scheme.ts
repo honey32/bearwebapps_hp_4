@@ -48,9 +48,9 @@ export const colorSchemes = {
     --color-bg-codeblock: var(--color-bg-dark);
     --color-bg-card: oklch(from var(--color-bg) 0.25 0.01 h);
 
-    --color-accent: oklch(from green 0.3 0.1 h);
+    --color-accent: oklch(from green 0.3 0.05 h);
     --color-accent-border: oklch(from green 0.7 0.1 h);
-    --color-accent-fore: oklch(from green 0.9 0.1 h);
+    --color-accent-fore: oklch(from yellowgreen 0.9 0.1 h);
 
     --color-accent2: oklch(from white 0.6 c h);
     --color-accent2-weak: var(--color-bg-card);
