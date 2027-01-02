@@ -60,6 +60,11 @@ updates:
           - "next"
           - "@next/*"
           - "eslint-config-next"
+      storybook:
+        patterns:
+          - "storybook"
+          - "@storybook/*"
+          - "vite-plugin-storybook-nextjs"
       eslint:
         patterns:
           - "eslint"
