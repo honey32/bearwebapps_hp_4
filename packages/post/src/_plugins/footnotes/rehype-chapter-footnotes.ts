@@ -238,10 +238,7 @@ const toFootnoteRefElement = (
 const footnoteRefFromNode = (node: ElementContent): Element | undefined => {
   if (node.type !== "element") return;
 
-  if (
-    node.tagName === "a" &&
-    hasProperty(node.properties, "dataFootnoteRef")
-  ) {
+  if (node.tagName === "a" && hasProperty(node.properties, "dataFootnoteRef")) {
     return node;
   }
 

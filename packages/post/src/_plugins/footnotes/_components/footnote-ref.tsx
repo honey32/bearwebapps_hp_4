@@ -72,11 +72,7 @@ export const FootnoteRef: FC<Props> = ({
           [{number}]
         </RefLink>
       </sup>
-      <Popover
-        id={tooltipId}
-        popover="hint"
-        role="tooltip"
-      >
+      <Popover id={tooltipId} popover="hint" role="tooltip">
         {children}
       </Popover>
     </>
