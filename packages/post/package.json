@@ -18,7 +18,10 @@
     "check-types": "tsc --noEmit"
   },
   "dependencies": {
+    "@repo/style": "workspace:*",
     "@vcarl/remark-headings": "0.1.0",
+    "mdast-util-gfm-footnote": "2.1.0",
+    "micromark-extension-gfm-footnote": "2.1.0",
     "react": "catalog:",
     "rehype-prism-plus": "2.0.2",
     "rehype-raw": "7.0.0",
@@ -33,6 +36,7 @@
   },
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",
+    "@types/hast": "3.0.5",
     "@types/mdast": "4.0.4",
     "@types/react": "catalog:",
     "@types/remark-heading-id": "1.0.0",
