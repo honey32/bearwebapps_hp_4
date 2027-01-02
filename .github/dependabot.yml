@@ -68,8 +68,12 @@ updates:
       eslint:
         patterns:
           - "eslint"
-          - "@eslint/js"
+          - "eslint-*"
+          - "@eslint/*"
           - "typescript-eslint"
+        exclude-patterns:
+          - "eslint-plugin-turbo"
+          - "eslint-config-next"
       remark:
         update-types:
           - "patch"
