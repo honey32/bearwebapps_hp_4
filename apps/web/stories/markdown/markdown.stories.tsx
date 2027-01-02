@@ -81,6 +81,16 @@ export const QuoteNarrow = Quote.extend({
 });
 
 /**
+ * 脚注を確認する。説明文は記事末尾ではなく、レベル2見出しで区切った章の末尾に出る。
+ * 同じ注釈の再参照、節の中の参照、導入部分の注釈も含む。
+ */
+export const Footnote = meta.story({
+  args: {
+    markdown: (await import("./fixtures/footnote.md")).default,
+  },
+});
+
+/**
  * `:::note` 記法を確認する。単一段落と、強調・コードを含む複数段落の Note がある。
  */
 export const Note = meta.story({
